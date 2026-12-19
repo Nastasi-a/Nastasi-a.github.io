@@ -242,6 +242,13 @@ header p {
   filter: brightness(75%) !important;
 }
 
+/* Положение надписи на фотографиях */
+
+.card.sold .gallery,
+.card.reserved .gallery {
+  position: relative;
+}
+
 /* ОБЩИЙ СТИЛЬ VENDU И RÉSERVÉ */
 
 .card.sold .gallery::after,
@@ -268,6 +275,14 @@ header p {
 
 .card.sold .gallery::after {
   content: "VENDU";
+}
+
+/* СКРЫТЬ ЦЕНУ И КОНТАКТЫ У ПРОДАННОГО ТОВАРА */
+
+.card.sold > p:nth-of-type(1),
+.card.sold .contact-note,
+.card.sold .contact-buttons {
+  display: none !important;
 }
 
 /* ЗАРЕЗЕРВИРОВАННЫЙ ТОВАР */
