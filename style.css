@@ -302,6 +302,11 @@ header p {
   line-height: 1.8;
 }
 
+/* СКРЫВАЕМ ЦЕНУ */
+.card.sold > p:nth-of-type(1) {
+  display: none !important;
+}
+
 /* ЗАРЕЗЕРВИРОВАННЫЙ ТОВАР */
 
 .card.reserved .gallery::after {
