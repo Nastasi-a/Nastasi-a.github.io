@@ -93,6 +93,57 @@ header p {
   font-weight: 700;
 }
 
+/* HORAIRES EXCEPTIONNELS */
+
+.opening-hours {
+  max-width: 850px;
+  margin: 30px auto 10px;
+  padding: 25px 35px;
+  background: #fff9ef;
+  border: 1px solid #d5c3a5;
+  border-left: 6px solid #5d744f;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(74, 70, 61, 0.08);
+  text-align: center;
+}
+
+.opening-hours h2 {
+  color: #5d744f;
+  font-size: 21px;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.opening-hours p {
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 5px 0;
+  color: #4a463d;
+}
+
+.opening-hours strong {
+  color: #5d744f;
+  font-weight: 700;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .opening-hours {
+    margin: 20px 15px 10px;
+    padding: 20px 15px;
+  }
+
+  .opening-hours h2 {
+    font-size: 18px;
+  }
+
+  .opening-hours p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+}
+
 /* ПОИСК */
 
 .search {
